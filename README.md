@@ -17,7 +17,12 @@ The website brings a large paint showroom catalogue into a simple, visual and mo
 - Room and surface inspiration cards
 - Thirteen paint brands plus wallpapers
 - Product discovery inside each brand
-- Searchable library of **2,234 paint shades**
+- Searchable library of **7,881 paint shades**
+  - Asian Paints: 2,200 shades
+  - Birla Opus: 2,322 shades
+  - Dulux: 384 shades
+  - Indigo Paints: 1,211 shades
+  - Kansai Nerolac: 1,764 shades
 - Shade filtering by brand and colour family
 - Large shade preview with WhatsApp enquiry
 - Paint quantity calculator
